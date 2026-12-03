@@ -1,0 +1,7 @@
+build/
+*.exe
+*.o
+*.dll
+vendor/
+shot_*.png
+*.log
