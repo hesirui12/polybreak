@@ -250,6 +250,12 @@ int main(int argc, char **argv)
     SetTargetFPS(144);
     SetExitKey(KEY_NULL);
 
+    if (FileExists("assets/icon-128.png"))
+    {
+        Image icon = LoadImage("assets/icon-128.png");
+        if (icon.data != NULL) { SetWindowIcon(icon); UnloadImage(icon); }
+    }
+
     World w;
     GameInit(&w);
 
